@@ -1,102 +1,187 @@
-* {
+/* General Reset */
+body {
+  font-family: 'Poppins', sans-serif;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: 'Poppins', Arial, sans-serif;
-  background: #f4f4f9;
-  color: #333;
+  background: #0f172a;
+  color: #e5e7eb;
   line-height: 1.6;
 }
 
 /* Header */
 header {
-  background: #007BFF;
+  background: #1e293b;
   color: #fff;
-  text-align: center;
-  padding: 50px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #38bdf8;
+}
+nav a {
+  color: #e5e7eb;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a:hover {
+  color: #facc15;
 }
 
-header h1 {
-  font-size: 2.8rem;
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+.hero h1 {
+  font-size: 3rem;
+  color: #38bdf8;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin: 20px 0;
+}
+.btn {
+  background: #f97316;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #38bdf8;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+h2 {
+  color: #facc15;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.6);
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.8);
+}
+.card h3 {
+  color: #38bdf8;
   margin-bottom: 10px;
 }
 
-header p {
-  font-size: 1.2rem;
-  opacity: 0.9;
+/* Workflow Steps */
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
 }
-
-/* Section Style */
-section {
-  max-width: 900px;
-  margin: 30px auto;
+.step {
+  background: #1e293b;
   padding: 25px;
-  background: #fff;
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease;
+  border-radius: 15px;
+  width: 220px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.6);
+}
+.step h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
 }
 
-section:hover {
-  transform: translateY(-5px);
+/* Contact Form */
+form {
+  max-width: 450px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
-
-h2 {
-  color: #007BFF;
-  margin-bottom: 15px;
-  border-bottom: 2px solid #007BFF;
-  display: inline-block;
-  padding-bottom: 5px;
-}
-
-/* Lists */
-ul, ol {
-  margin-left: 20px;
-  padding-left: 10px;
-}
-
-li {
-  margin-bottom: 8px;
-  font-size: 1.05rem;
-}
-
-/* Portfolio Images */
-#portfolio img {
-  margin: 10px;
+input, textarea {
+  padding: 12px;
+  border: 1px solid #475569;
   border-radius: 8px;
-  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
-  transition: transform 0.3s ease;
-}
-
-#portfolio img:hover {
-  transform: scale(1.05);
-}
-
-/* Button */
-button {
-  background: #007BFF;
-  color: #fff;
-  border: none;
-  padding: 12px 25px;
-  border-radius: 6px;
-  cursor: pointer;
   font-size: 1rem;
-  transition: background 0.3s ease, transform 0.2s ease;
+  background: #0f172a;
+  color: #e5e7eb;
 }
-
-button:hover {
-  background: #0056b3;
-  transform: scale(1.05);
+button.btn {
+  border: none;
+  cursor: pointer;
 }
 
 /* Footer */
 footer {
-  background: #333;
-  color: #fff;
-  text-align: center;
-  padding: 15px;
-  margin-top: 30px;
-}  
+  background: #1e293b;   /* Dark navy background */
+  color: #e5e7eb;        /* Light text */
+  text-align: center;    /* Centered content */
+  padding: 25px 20px;    /* Space around text */
+  font-size: 0.95rem;    /* Slightly smaller text */
+  border-top: 2px solid #38bdf8; /* Accent line */
+}
+
+footer p {
+  margin: 8px 0;         /* Space between lines */
+}
+
+footer a {
+  color: #38bdf8;        /* Accent link color */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer a:hover {
+  color: #facc15;        /* Hover effect */
+}
+
+
+
+
+
+
+/* Video Demo Section */
+.video-demos {
+  margin-top: 40px;
+}
+.video-demos h3 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+.video-box {
+  margin: 20px auto;
+  max-width: 560px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.6);
+  border-radius: 10px;
+  overflow: hidden;
+}
+#demo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  color: #facc15;
+}

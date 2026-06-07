@@ -2,56 +2,155 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Asix Data Annotation</title>
+  <title>NexSphere AI - Data Annotation</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Header -->
   <header>
-    <h1>Asix Data Annotation Services</h1>
-    <p>Accurate • Reliable • Fast</p>
+    <div class="logo">NexSphere AI</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#choose">Why Choose Us</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <section id="about">
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Accurate Labels, Smarter AI</h1>
+    <p>We deliver high-quality image, video, and text annotation services to power your AI solutions.</p>
+    <a href="#contact" class="btn">Get Started</a>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Image Annotation</h3>
+        <p>Bounding boxes, polygons, segmentation for computer vision datasets.</p>
+      </div>
+      <div class="card">
+        <h3>Video Annotation</h3>
+        <p>Frame-by-frame object tracking and activity recognition.</p>
+      </div>
+      <div class="card">
+        <h3>Text Annotation</h3>
+        <p>Sentiment analysis, entity recognition, and NLP dataset labeling.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workflow -->
+  <section id="workflow" class="workflow">
+    <h2>Our Workflow</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>1. Receive Data</h3>
+        <p>We collect raw datasets from clients securely.</p>
+      </div>
+      <div class="step">
+        <h3>2. Annotate</h3>
+        <p>Our team labels images, videos, and text with precision.</p>
+      </div>
+      <div class="step">
+        <h3>3. Quality Check</h3>
+        <p>Every annotation undergoes strict quality assurance.</p>
+      </div>
+      <div class="step">
+        <h3>4. Submit/Deliver Annotated Data</h3>
+        <p>Final annotated datasets are delivered on time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="portfolio">
+    <h2>Portfolio</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>E-commerce Product Classification</h3>
+        <p>Annotated thousands of product images for category prediction.</p>
+      </div>
+      <div class="card">
+        <h3>Autonomous Vehicle Detection</h3>
+        <p>Bounding box annotations for pedestrians, vehicles, and traffic signs.</p>
+      </div>
+      <div class="card">
+        <h3>Customer Review Sentiment</h3>
+        <p>Labeled text data for positive, neutral, and negative sentiment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="choose" class="choose">
+    <h2>Why Choose Us</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Accuracy</h3>
+        <p>We ensure precise annotations that improve AI model performance.</p>
+      </div>
+      <div class="card">
+        <h3>Scalability</h3>
+        <p>Capable of handling large datasets with quick turnaround.</p>
+      </div>
+      <div class="card">
+        <h3>Reliability</h3>
+        <p>On-time delivery and consistent quality assurance.</p>
+      </div>
+      <div class="card">
+        <h3>Expertise</h3>
+        <p>Experienced team with knowledge of industry-standard tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
     <h2>About Us</h2>
-    <p>We are a two-member team specializing in image and video annotation for AI/ML projects. Our goal is to deliver high-quality labeled datasets that help companies train better models.</p>
+    <p>We are a dedicated team of annotators passionate about helping AI startups and enterprises build smarter models. With expertise in tools like Labelbox, CVAT, and LabelImg, we ensure precision and scalability.</p>
   </section>
+   
 
-  <section id="services">
-    <h2>Services</h2>
-    <ul>
-      <li>Image Annotation (Bounding Boxes, Classification)</li>
-      <li>Video Annotation (Object Tracking, Frame Labeling)</li>
-      <li>Text Annotation (Entity Tagging, Sentiment Analysis)</li>
-      <li>Audio Transcription & Labeling</li>
-    </ul>
-  </section>
+  <!-- Video Demo Section -->
+  <div class="video-demos">
+    <h3  id="demo">Demo Video</h3>
+    <div class="video-box">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/WwJNm-gmzp4?si=h5oZxixZ59CprI1U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    
+  </div>
+</section>
 
-  <section id="workflow">
-    <h2>Workflow</h2>
-    <ol>
-      <li>Receive raw data</li>
-      <li>Annotate using tools (LabelImg, CVAT, Doccano)</li>
-      <li>Quality check with double verification</li>
-      <li>Deliver labeled dataset</li>
-    </ol>
-  </section>
 
-  <section id="portfolio">
-    <h2>Portfolio Samples</h2>
-    <p>Here are some examples of our annotation work:</p>
-    <img src="sample1.jpg" alt="Bounding box example" width="300">
-    <img src="sample2.jpg" alt="Video frame annotation" width="300">
-  </section>
+<br>
+<!--Form filling-->
 
-  <section id="contact">
-    <h2>Contact Us</h2>
-    <p>Email: asix.annotation@gmail.com</p>
-    <p>Phone: +91-XXXXXXXXXX</p>
-    <button>Hire Us</button>
-  </section>
+<form id="contact" action="https://formsubmit.co/nexsphereai0@gmail.com" method="POST">
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="Your Message" required></textarea>
+  
+  <!-- Hidden fields for better control -->
+  <input type="hidden" name="_subject" value="New Client Message from Portfolio">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_autoresponse" value="Thank you for contacting NexSphere AI. We will reply soon.">
 
+  <button type="submit" class="btn">Send Message</button>
+</form>
+
+
+
+
+
+  <!-- Footer -->
   <footer>
-    <p>© 2026 Asix Data Annotation Team</p>
+    <p>© 2026 NexSphere AI | Data Annotation Services</p>
   </footer>
 </body>
 </html>
